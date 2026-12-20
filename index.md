@@ -46,8 +46,10 @@ I usually go by 'Duk,' by pronouncing 'DOOK' quickly. Want to enunciate my first
 ## Working Papers
 * <a href="https://kimdukgyoo.github.io/PDFfiles/SGLPT.pdf" target="_blank">Experience in the Same-Gender Environments and Low-Promotability Tasks</a> (with <a href="https://sites.google.com/view/mchoi" target="_blank">Minseo Choi</a> and <a href="https://sites.google.com/site/jungseeun/" target="_blank">SeEun Jung</a>)
 * <a href="https://kimdukgyoo.github.io/PDFfiles/LuckLying.pdf" target="_blank">Does Honesty Respond to Unrelated Luck?</a> (with <a href="https://sites.google.com/view/franziskaheinicke/research?authuser=0" target="_blank">Franziska Heinicke</a> and <a href="https://sites.google.com/site/diogogeraldes/research" target="_blank">Diogo Geraldes</a>)
-* <a href="https://kimdukgyoo.github.io/PDFfiles/positiveselection.pdf" target="_blank">Unveiling the Failure of Positive Selection</a> (with <a href="https://sites.google.com/site/dongkyuchang/" target="_blank">Dongkyu Chang</a> and <a href="http://wooyoung.people.ust.hk/" target="_blank">Wooyoung Lim</a>)
+* <a href="https://kimdukgyoo.github.io/PDFfiles/positiveselection.pdf" target="_blank">Unveiling the Failure of Positive Selection</a> (with <a href="https://sites.google.com/site/dongkyuchang/" target="_blank">Dongkyu Chang</a> and <a href="http://wooyoung.people.ust.hk/" target="_blank">Wooyoung Lim</a>), minor revision.
+<!--
 * <a href="https://kimdukgyoo.github.io/PDFfiles/NationAsIdentity.pdf" target="_blank">The Nation as Identity of Last Resort</a>
+-->
 
 ### Dormant
 * <a href="https://kimdukgyoo.github.io/PDFfiles/CoinStrategyandCharitableGiving.pdf" target="_blank"> The Coin Strategy and Charitable Giving</a>
