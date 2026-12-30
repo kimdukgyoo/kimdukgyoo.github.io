@@ -1,5 +1,7 @@
 Fullname	|	한국어 발음?	|	ID number	|	Email address
+
 ---+---+---
+
 ABEBI MINERVA	|	아베비 미네르바	|	2026821010	|	u3657229@connect.hku.hk
 
 AHAN BANERJEE	|	아한 베너지	|	2026821490	|	s226307388@deakin.edu.au
