@@ -1,5 +1,5 @@
 Fullname	|	한국어 발음?	|	ID number	|	Email address
-
+---+---+---
 ABEBI MINERVA	|	아베비 미네르바	|	2026821010	|	u3657229@connect.hku.hk
 
 AHAN BANERJEE	|	아한 베너지	|	2026821490	|	s226307388@deakin.edu.au
@@ -95,4 +95,5 @@ YUN KIM	|	윤 킴	|	2026820833	|	ykim34@risd.edu
 YUTA NOJIRI	|	유타 노지리	|	2026821894	|	yuta.nojiri@icloud.com
 
 YUWEN LU	|	유웬 루	|	2026820773	|	u3669135@connect.hku.hk
+
 YUXUAN HOU	|	유슈안 호우	|	2026820619	|	aimee230206@outlook.com
